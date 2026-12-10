@@ -23,11 +23,13 @@
    "url": "https://www.aozora.gr.jp/cards/000119/card43043.html"
   }
  ],
- "status": "未校正",
+ "status": "下校正済み",
  "license": {
   "text": "CC0 1.0"
  },
- "translation": null,
+ "translation": {
+  "count": 111
+ },
  "blocks": [
   {
    "id": "nakajima-atsushi-waka-denai-uta-000001",
@@ -2276,7 +2278,7 @@
   "blocks": 111,
   "chars": 2896,
   "poems": 111,
-  "yaku": 0,
+  "yaku": 111,
   "editions": 1,
   "updated": "2026-11-22",
   "updated_at": "2026-11-22T03:24:44+09:00"
